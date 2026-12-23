@@ -102,7 +102,6 @@ sub-second chatter).
 
 ## What I learned
 
-<!-- This is a starting draft — run it on your own data and rewrite it in your own words. -->
 What surprised me is how much you can catch from connection metadata alone. I expected to need packet
 contents, but a scan and a beacon each have a distinctive *shape* in time. The beaconing detector
 taught me the most: my first version just checked that connections were evenly spaced, which flagged
