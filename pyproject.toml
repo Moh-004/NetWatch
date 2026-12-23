@@ -12,7 +12,7 @@ license = { text = "MIT" }
 dependencies = []  # standard library only
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.6", "bandit>=1.7"]
+dev = ["pytest>=9.2.0", "ruff>=0.6", "bandit>=1.7"]
 
 [project.scripts]
 netwatch = "netwatch.cli:main"
